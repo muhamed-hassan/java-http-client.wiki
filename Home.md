@@ -16,4 +16,5 @@
         <version>1.0</version>
     </dependency>
     ```
+  - Extend this class [HttpClient](https://github.com/muhamed-hassan/java-http-client/blob/master/src/main/java/com/lib/integration/HttpClient.java)
 
