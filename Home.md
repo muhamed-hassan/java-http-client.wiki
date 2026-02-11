@@ -11,7 +11,7 @@
 * Add this to your **pom.xml** to be used in your project as a 3rd party library
   - ```
     <dependency>
-        <groupId>com.lib.integration</groupId>
+        <groupId>lib</groupId>
         <artifactId>java-http-client</artifactId>
         <version>1.0</version>
     </dependency>
